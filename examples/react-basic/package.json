@@ -1,0 +1,15 @@
+{
+  "name": "orbit-example-react-basic",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cargo run -q -p orbit_cli -- dev",
+    "build": "cargo run -q -p orbit_cli -- build",
+    "preview": "cargo run -q -p orbit_cli -- preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
