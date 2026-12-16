@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "cargo run -q -p orbit_cli -- dev",
-    "build": "cargo run -q -p orbit_cli -- build",
-    "preview": "cargo run -q -p orbit_cli -- preview"
+    "dev": "cargo run -q -p orbit -- dev",
+    "build": "cargo run -q -p orbit -- build",
+    "preview": "cargo run -q -p orbit -- preview"
   },
   "dependencies": {
     "react": "^19.0.0",
