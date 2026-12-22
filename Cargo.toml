@@ -6,3 +6,8 @@ members = ["crates/*"]
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
 deno_core = "0"
+oxc = { version = "=0.164.0", features = [
+  "transformer",
+  "codegen",
+  "semantic",
+] }
